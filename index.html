@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,10 +7,13 @@
   <title>Syntropic — independent game developer</title>
   <meta name="description" content="Syntropic is an independent game developer. Currently building RFT — Room For Two (18+).">
   <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="logo.png">
+
+  <link id="favicon" rel="icon" href="logo.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@500;700&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+
   <style>
     :root {
       --bg: #fafafa;
@@ -18,6 +22,7 @@
       --line: #0a0a0a;
       --invert: 0;
     }
+
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0a0a0a;
@@ -27,8 +32,15 @@
         --invert: 1;
       }
     }
-    * { box-sizing: border-box; }
-    html { color-scheme: light dark; }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      color-scheme: light dark;
+    }
+
     body {
       margin: 0;
       background: var(--bg);
@@ -37,11 +49,13 @@
       font-size: 1.0625rem;
       line-height: 1.65;
     }
+
     .wrap {
       max-width: 62rem;
       margin: 0 auto;
       padding: 0 1.5rem;
     }
+
     .hero {
       min-height: 78vh;
       display: flex;
@@ -49,19 +63,27 @@
       justify-content: center;
       padding: 4rem 0 3rem;
     }
-    .hero h1 { margin: 0; line-height: 0; }
+
+    .hero h1 {
+      margin: 0;
+      line-height: 0;
+    }
+
     .logo {
       display: block;
       width: 100%;
       height: auto;
+      background: transparent;
       filter: invert(var(--invert));
     }
+
     .lead {
       margin: 2.25rem 0 0;
       max-width: 30rem;
       color: var(--muted);
       font-size: 1.25rem;
     }
+
     section {
       border-top: 2px solid var(--line);
       padding: 2.5rem 0 3.5rem;
@@ -69,6 +91,7 @@
       grid-template-columns: 1fr 2fr;
       gap: 1.5rem 3rem;
     }
+
     h2 {
       margin: 0;
       font-family: "Oxanium", "Helvetica Neue", Arial, sans-serif;
@@ -77,8 +100,16 @@
       line-height: 1.2;
       letter-spacing: 0.01em;
     }
-    .body > :first-child { margin-top: 0; }
-    p { margin: 0 0 1rem; max-width: 36rem; }
+
+    .body > :first-child {
+      margin-top: 0;
+    }
+
+    p {
+      margin: 0 0 1rem;
+      max-width: 36rem;
+    }
+
     .notice {
       display: inline-block;
       margin-top: 0.5rem;
@@ -87,71 +118,202 @@
       color: var(--bg);
       max-width: 36rem;
     }
+
     .notice strong {
       font-family: "Oxanium", sans-serif;
       font-weight: 700;
       margin-right: 0.35rem;
     }
-    ul { list-style: none; margin: 0; padding: 0; }
-    li { margin-bottom: 0.6rem; }
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 0.6rem;
+    }
+
     a {
       color: var(--fg);
       text-decoration-thickness: 2px;
       text-underline-offset: 0.22em;
     }
-    a:hover { text-decoration-thickness: 4px; }
+
+    a:hover {
+      text-decoration-thickness: 4px;
+    }
+
     a:focus-visible {
       outline: 3px solid var(--fg);
       outline-offset: 3px;
     }
+
     footer {
       border-top: 2px solid var(--line);
       padding: 1.5rem 0 3rem;
       color: var(--muted);
       font-size: 0.9rem;
     }
+
     @media (max-width: 40rem) {
-      section { grid-template-columns: 1fr; }
-      .hero { min-height: 62vh; }
+      section {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: 62vh;
+      }
     }
   </style>
 </head>
+
 <body>
   <div class="wrap">
+
     <header class="hero">
-      <h1><img class="logo" src="logo.png" alt="Syntropic" width="1136" height="158"></h1>
-      <p class="lead">Independent game developer.</p>
+      <h1>
+        <img
+          id="logo"
+          class="logo"
+          src="logo.png"
+          alt="Syntropic"
+          width="1136"
+          height="158"
+        >
+      </h1>
+
+      <p class="lead">
+        Independent game developer.
+      </p>
     </header>
 
     <main>
       <section>
         <h2>In development</h2>
+
         <div class="body">
           <p><strong>RFT — Room For Two</strong></p>
-          <p>A game about a guy and a girl who live together. It is in active development. The story, screenshots and details will appear here as the project grows.</p>
-          <p class="notice"><strong>18+</strong> This project contains mature content and is intended for adult audiences only.</p>
+
+          <p>
+            A game about a guy and a girl who live together.
+            It is in active development. The story, screenshots
+            and details will appear here as the project grows.
+          </p>
+
+          <p class="notice">
+            <strong>18+</strong>
+            This project contains mature content and is intended
+            for adult audiences only.
+          </p>
         </div>
       </section>
 
       <section>
         <h2>Follow</h2>
+
         <div class="body">
           <ul>
-            <li><a href="https://syntropic.itch.io">Devlog and releases on itch.io</a></li>
-            <li><a href="https://github.com/Syntropic-CLX">Syntropic-CLX on GitHub</a></li>
+            <li>
+              <a href="https://syntropic.itch.io">
+                Devlog and releases on itch.io
+              </a>
+            </li>
+
+            <li>
+              <a href="https://github.com/Syntropic-CLX">
+                Syntropic-CLX on GitHub
+              </a>
+            </li>
           </ul>
         </div>
       </section>
 
       <section>
         <h2>Contact</h2>
+
         <div class="body">
-          <p><a href="mailto:syntropic.clx@gmail.com">syntropic.clx@gmail.com</a></p>
+          <p>
+            <a href="mailto:syntropic.clx@gmail.com">
+              syntropic.clx@gmail.com
+            </a>
+          </p>
         </div>
       </section>
     </main>
 
     <footer>© 2026 Syntropic</footer>
+
   </div>
+
+  <script>
+    async function removeLogoBackground() {
+      const logo = document.getElementById("logo");
+
+      try {
+        await logo.decode();
+
+        const canvas = document.createElement("canvas");
+
+        canvas.width = logo.naturalWidth;
+        canvas.height = logo.naturalHeight;
+
+        const ctx = canvas.getContext("2d", {
+          willReadFrequently: true
+        });
+
+        if (!ctx) {
+          throw new Error("Canvas context unavailable.");
+        }
+
+        ctx.drawImage(logo, 0, 0);
+
+        const imageData = ctx.getImageData(
+          0,
+          0,
+          canvas.width,
+          canvas.height
+        );
+
+        const pixels = imageData.data;
+
+        for (let i = 0; i < pixels.length; i += 4) {
+          const r = pixels[i];
+          const g = pixels[i + 1];
+          const b = pixels[i + 2];
+          const originalAlpha = pixels[i + 3];
+          const luminance =
+            r * 0.2126 +
+            g * 0.7152 +
+            b * 0.0722;
+
+          const alpha = Math.round(
+            (1 - luminance / 255) * originalAlpha
+          );
+
+          pixels[i]     = 0;
+          pixels[i + 1] = 0;
+          pixels[i + 2] = 0;
+          pixels[i + 3] = alpha;
+        }
+
+        ctx.putImageData(imageData, 0, 0);
+
+        const transparentLogo = canvas.toDataURL("image/png");
+
+        logo.src = transparentLogo;
+
+        document.getElementById("favicon").href = transparentLogo;
+
+        console.info("+");
+
+      } catch (error) {
+        console.error("ops", error);
+      }
+    }
+
+    removeLogoBackground();
+  </script>
 </body>
 </html>
