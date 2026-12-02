@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Syntropic — independent game developer</title>
+  <meta name="description" content="Syntropic is an independent game developer. Currently building RFT — Room For Two (18+).">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --night: #101420;
+      --dusk: #1a2033;
+      --paper: #e9e5dc;
+      --muted: #98a0b5;
+      --lamp: #f0c56e;
+      --line: #2a3250;
+    }
+    * { box-sizing: border-box; }
+    html { color-scheme: dark; }
+    body {
+      margin: 0;
+      background: var(--night);
+      color: var(--paper);
+      font-family: "Literata", Georgia, "Times New Roman", serif;
+      font-size: 1.0625rem;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 6rem 1.5rem 4rem;
+    }
+    h1, h2 {
+      font-family: "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.1;
+      margin: 0;
+    }
+    .mark {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1.75rem;
+    }
+    .mark span {
+      width: 1.5rem;
+      height: 1.5rem;
+      border: 2px solid var(--lamp);
+      border-radius: 3px;
+    }
+    .mark span:first-child { background: var(--lamp); }
+    h1 {
+      font-size: clamp(3rem, 12vw, 5.5rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+    .lead {
+      margin: 1.25rem 0 0;
+      color: var(--muted);
+      font-size: 1.2rem;
+    }
+    section {
+      margin-top: 4.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--line);
+    }
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+    p { margin: 0 0 1rem; }
+    .notice {
+      margin-top: 1.5rem;
+      padding: 0.9rem 1.1rem;
+      background: var(--dusk);
+      border-left: 3px solid var(--lamp);
+      font-size: 0.97rem;
+    }
+    .notice strong { color: var(--lamp); }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { margin-bottom: 0.5rem; }
+    a {
+      color: var(--paper);
+      text-decoration-color: var(--lamp);
+      text-underline-offset: 0.2em;
+      text-decoration-thickness: 2px;
+    }
+    a:hover { color: var(--lamp); }
+    a:focus-visible {
+      outline: 2px solid var(--lamp);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+    footer {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 0 1.5rem 3rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="mark" aria-hidden="true"><span></span><span></span></div>
+      <h1>Syntropic</h1>
+      <p class="lead">Independent game developer.</p>
+    </header>
+
+    <section>
+      <h2>RFT — Room For Two</h2>
+      <p>A game about a guy and a girl who live together. It is in active development, and the story, screenshots and details will appear here as the project grows.</p>
+      <p class="notice"><strong>18+</strong> This project contains mature content and is intended for adult audiences only.</p>
+    </section>
+
+    <section>
+      <h2>Follow the project</h2>
+      <ul>
+        <li><a href="https://syntropic.itch.io">Devlog and releases on itch.io</a></li>
+        <li><a href="https://github.com/Syntropic-CLX">Syntropic-CLX on GitHub</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p><a href="mailto:syntropic.clx@gmail.com">syntropic.clx@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Syntropic</p>
+  </footer>
+</body>
+</html>
